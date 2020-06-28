@@ -21,4 +21,4 @@ ADDoS is similar to AC and AR, but while AC and AR protect against actuall "play
 SUW is something special, as all the other shields (as of right now) protect against connections or cheating, this does not. it watches the usage of the server in ram, memory and tps, if the usage is too high in ram or tps (in tps meaning the dps is around 0-15) it will assume there are lag machines or intensive player activity, in that case it will report the usage level, going from 0 (a good usage but not massive) to 5 (alert, server usage to maximum, intensive actions needed), if nothing is done in the span of 15 minutes (it can vary based on the usage change), its going to shut down the server. while in memory it checks whenever the server machine (the computer or server in wich it is hosted) uses too much memory, wich can affect gamplay and if not dealt with it will not save anything untill it has more space.
 
 
-
+(Anthing you see here might be/is in development)
